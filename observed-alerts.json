@@ -1,0 +1,16 @@
+[
+  {
+    "user": "analyst-demo",
+    "source": "192.0.2.10",
+    "success_id": "s1",
+    "failure_ids": [
+      "f0",
+      "f1",
+      "f2",
+      "f3",
+      "f4"
+    ],
+    "time": "2026-12-31T12:05:00Z",
+    "disposition": "investigate; not proof of compromise"
+  }
+]

@@ -1,0 +1,6 @@
+{"id": "f0", "time": "2026-12-31T12:00:00Z", "user": "analyst-demo", "source": "192.0.2.10", "result": "failure"}
+{"id": "f1", "time": "2026-12-31T12:01:00Z", "user": "analyst-demo", "source": "192.0.2.10", "result": "failure"}
+{"id": "f2", "time": "2026-12-31T12:02:00Z", "user": "analyst-demo", "source": "192.0.2.10", "result": "failure"}
+{"id": "f3", "time": "2026-12-31T12:03:00Z", "user": "analyst-demo", "source": "192.0.2.10", "result": "failure"}
+{"id": "f4", "time": "2026-12-31T12:04:00Z", "user": "analyst-demo", "source": "192.0.2.10", "result": "failure"}
+{"id": "s1", "time": "2026-12-31T12:05:00Z", "user": "analyst-demo", "source": "192.0.2.10", "result": "success"}
